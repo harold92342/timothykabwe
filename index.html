@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Timothée Kabwe | Digital Transformation PM</title>
+  <title>Timothée Kabwe | Project Manager Digital</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -16,6 +17,20 @@
       color: white;
       padding: 60px 20px;
       text-align: center;
+    }
+    .lang-switch {
+      margin-top: 15px;
+    }
+    .lang-switch button {
+      padding: 8px 14px;
+      margin: 0 5px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .lang-switch button:hover {
+      opacity: 0.8;
     }
     section {
       max-width: 900px;
@@ -33,45 +48,94 @@
       color: #777;
       font-size: 14px;
     }
+    .hidden {
+      display: none;
+    }
   </style>
+
+  <script>
+    function switchLang(lang) {
+      document.getElementById('fr').classList.add('hidden');
+      document.getElementById('en').classList.add('hidden');
+      document.getElementById(lang).classList.remove('hidden');
+    }
+  </script>
 </head>
+
 <body>
 
 <header>
   <h1>Timothée Kabwe</h1>
   <p>Project Manager | Digital & IT Transformation</p>
+
+  <div class="lang-switch">
+    <button onclick="switchLang('fr')">🇫🇷 Français</button>
+    <button onclick="switchLang('en')">🇬🇧 English</button>
+  </div>
 </header>
 
-<section>
-  <h2>About Me</h2>
-  <p>
-    Project Manager specialized in digital transformation, IT projects,
-    and data-driven initiatives. I support organizations in adopting
-    modern technologies and delivering impactful change.
-  </p>
-</section>
+<!-- ===== FRANÇAIS ===== -->
+<div id="fr">
+  <section>
+    <h2>À propos de moi</h2>
+    <p>
+      Chef de projet spécialisé en transformation digitale, projets IT
+      et initiatives basées sur les données. J’accompagne les organisations
+      dans l’adoption des technologies modernes et l’optimisation des processus.
+    </p>
+  </section>
 
-<section>
-  <h2>Core Skills</h2>
-  <ul>
-    <li>Digital Transformation</li>
-    <li>IT Project Management</li>
-    <li>Stakeholder Management</li>
-    <li>Process Optimization</li>
-    <li>Data & Performance Analysis</li>
-  </ul>
-</section>
+  <section>
+    <h2>Compétences clés</h2>
+    <ul>
+      <li>Transformation digitale</li>
+      <li>Gestion de projets IT (Agile & Cycle en V)</li>
+      <li>Gestion des parties prenantes</li>
+      <li>Optimisation des processus</li>
+      <li>Analyse de données & performance</li>
+    </ul>
+  </section>
 
-<section>
-  <h2>Contact</h2>
-  <p>Email: timothekabwe@gmail.com</p>
-  <p>GitHub: https://github.com/harold92342</p>
-  <p>LinkedIn: https://www.linkedin.com/in/timkabwe/?locale=en_US</p>
-</section>
+  <section>
+    <h2>Contact</h2>
+    <p>Email : timothekabwe@gmail.com</p>
+    <p>GitHub : https://github.com/harold92342</p>
+  </section>
+</div>
+
+<!-- ===== ENGLISH ===== -->
+<div id="en" class="hidden">
+  <section>
+    <h2>About Me</h2>
+    <p>
+      Project Manager specialized in digital transformation, IT projects,
+      and data-driven initiatives. I help organizations adopt modern
+      technologies and deliver impactful change.
+    </p>
+  </section>
+
+  <section>
+    <h2>Core Skills</h2>
+    <ul>
+      <li>Digital Transformation</li>
+      <li>IT Project Management (Agile & Waterfall)</li>
+      <li>Stakeholder Management</li>
+      <li>Process Optimization</li>
+      <li>Data & Performance Analysis</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email: timothekabwe@gmail.com</p>
+    <p>GitHub: https://github.com/harold92342</p>
+  </section>
+</div>
 
 <footer>
-  © 2026 Portfolio Timothée KABWE 
+  © 2026 Timothée Kabwe — Portfolio Professionnel
 </footer>
 
 </body>
 </html>
+
